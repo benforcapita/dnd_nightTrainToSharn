@@ -17,6 +17,7 @@ tags:
 
 ## The Dinner Bell
 An hour into the journey, a formal dinner is announced in the Dining Car. Players are "honored guests" at a table near Lady [[Lady Elira ir'Orien|Elira] ir'Orien|Elira]]. The nobles at the surrounding tables do not hide their disdain.
+Their first-class ticket also opens the First Class Lounge. Nobody can turn them away, and everybody would like to.
 
 > **Hebrew / עברית:**
 > **צלצול ארוחת הערב:** שעה לתוך הנסיעה, ארוחה רשמית מוכרזת בקרון האוכל. השחקנים הם "אורחים מכובדים" ליד שולחן ליד ליידי אלירה. האצילים בשולחנות מסביב לא מסתירים את בוזם.
@@ -54,10 +55,10 @@ An hour into the journey, a formal dinner is announced in the Dining Car. Player
 **[[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]] ir'Deneith]]** finds the players alone. No preamble.
 
 **Dialogue:**
-> *"You're being watched. Not by me — I don't care what you've done. But there are others on this train who are not what they seem. Stay in your seats. Don't wander. And if you see anything unusual near the cargo car, you tell me. Not Lady [[Lady Elira ir'Orien|Elira] ir'Orien|Elira]]. Me."*
+> *"You're being watched. Not by me — I don't care what you've done. But there are others on this train who are not what they seem. Stay in your cabins. Don't wander. And if you see anything unusual near the cargo car, you tell me. Not Lady [[Lady Elira ir'Orien|Elira] ir'Orien|Elira]]. Me."*
 
 **Hebrew:**
-> *"אתם נצפים. לא על ידי — אני לא אכפת לי מה שעשיתם. אך יש אחרים על רכבת זו שאינם מה שנראה. הישארו במושבים שלכם. אל תשוטטו. ואם תראו משהו בלתי רגיל ליד קרון המטען, תגידו לי. לא לליידי אלירה. לי."*
+> *"אתם נצפים. לא על ידי — אני לא אכפת לי מה שעשיתם. אך יש אחרים על רכבת זו שאינם מה שנראה. הישארו בתאים שלכם. אל תשוטטו. ואם תראו משהו בלתי רגיל ליד קרון המטען, תגידו לי. לא לליידי אלירה. לי."*
 
 ## Encounter 4: The Veteran at the Bar
 A **drunk veteran** (not one of the players) sits at the lounge bar, muttering.

@@ -62,7 +62,7 @@ It was built to symbolize unity after the [[Timeline|Last War]]. In reality, it 
 ### 8. Passenger Cars
 - Standard accommodations
 - Most passengers are minor nobles, journalists, House functionaries
-- One car is almost entirely empty — "reserved for dignitaries who canceled"
+- One car is first-class cabins, almost entirely empty — "reserved for dignitaries who canceled". The veterans are given cabins here
 
 ### 9. Observation Car
 - Glass walls, panoramic views

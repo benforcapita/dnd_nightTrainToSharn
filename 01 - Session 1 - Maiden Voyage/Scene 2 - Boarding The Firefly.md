@@ -39,7 +39,8 @@ But beneath it all: a faint vibration, like the train is *hungry*.
 ## Key Locations Shown
 - **First Class Lounge** — where Lady [[Lady Elira ir'Orien|Elira] ir'Orien|Elira]] holds court
 - **Dining Car** — silver service, crystal, uncomfortable stares
-- **Passenger Cars** — the players' assigned seats, surprisingly comfortable
+- **First Class Cabins** — the veterans' ticket is first class, so the players get private cabins in the car set aside for dignitaries who canceled
+- **Passenger Cars** — ordinary seats, full of people who notice where the veterans are being led
 - **Observation Car** — glass walls, stunning views, a place to breathe
 - **Cargo Car** — locked, guarded, *interesting*
 
@@ -50,6 +51,8 @@ But beneath it all: a faint vibration, like the train is *hungry*.
 - Various servants, guards, and aristocratic passengers
 
 ## Seeds Planted
+- An attendant checks the players' first-class tickets twice, then apologizes a little too warmly
+- The name cards on their cabin doors still show the dignitaries who never came
 - A nervous clerk drops papers near the cargo manifest
 - [[Professor Nymm]] asks players if they "feel anything unusual" near the cargo car
 - A [[House Deneith]] guard whispers to another: "The array is unstable."

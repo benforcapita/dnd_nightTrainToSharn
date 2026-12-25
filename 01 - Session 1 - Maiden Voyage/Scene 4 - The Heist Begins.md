@@ -42,6 +42,9 @@ Through the smoke and rain entering through broken windows, **[[Captain Ash]]** 
 **Hebrew:**
 > *"אף אחד לא צריך למות היום. אנחנו כאן בשביל מה שבקרון המטען. בית אוריין העבירו נשקים עתיקים ברחבי חורוויר תחת מסווה של אחדות. אנחנו כאן כדי לעצור את זה. הישארו למטה. הישארו בשקט. וכשזה ייגמר, ספרו לילדים שלכם שראיתם משהו ששווה לזכור."*
 
+## First-Class Tickets
+The raiders controlling the passengers sort them by ticket. First class means House friends, so the players are treated as such until [[Captain Ash|Ash]] looks at them properly and sees soldiers.
+
 ## What [[Captain Ash|Ash]] Actually Wants
 He wants [[The Statue]]. He believes it contains something dangerous that [[House Orien]] plans to weaponize. He is half-right. He does not know about [[The Siberys Shard]] — only that [[The Statue]] is important.
 
