@@ -20,9 +20,12 @@ The fight sprawls across multiple cars. Use the [[Environmental Hazards]] table 
 
 ## Combatants
 
-### [[Captain Ash]]'s Raiders (4 remaining)
+### [[Captain Ash]]'s Raiders
+*Six boarded. For a level 3 party, run this fight from [[Train Fight - Level 3]].*
 - **2 Train Raiders** (see [[Train Raider Statblocks]]) — engaging Deneith guards
 - **1 Saboteur** — attempting to breach the cargo car seal
+- **1 Heavy** — holding the cargo car door, out of the players' fight
+- **2 Train Raiders** — holding the engine car; they return with the Heavy in [[Scene 6 - The Statue Car]]
 - **[[Captain Ash]]** — commanding from the junction between cars
 
 ### [[House Deneith]] Security (3 guards + [[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]])
