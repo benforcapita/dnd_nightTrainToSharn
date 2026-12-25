@@ -23,7 +23,8 @@ Like a train gathering speed — gentle, then unstoppable.
 > **מטרת הסשן:** ל introduce את העולם, הטון, גחלילית, האווירה הפוליטית, דינמיקת המפלגה, והתעלומה המרכזית. הסשן צריך להתחיל לאט וחברתית לפני שהוא מתפוצץ לפעולה. כמו רכבת שמגבירה מהירות — עדינה, ואז בלתי ניתנת לעצירה.
 
 ## Session Structure
-1. **Arrival at [[Thronehold]]** — rain, checkpoints, tension
+0. **[[Scene 0 - The Night Sharn Burned|The night Sharn burned]]** — level 20, one round, one survivor
+1. **[[Scene 1 - Thronehold Station|Thronehold Station]]** — two worlds and one gate
 2. **Boarding [[The Firefly]]** — wonder, discomfort, beauty
 3. **Social roleplay** — meet NPCs, feel the class divide
 4. **Strange cargo** — hints that something is wrong
@@ -49,6 +50,10 @@ They are exhausted, wounded, and suddenly very important to some very dangerous 
 - The party starts at **level 3**
 - They are Last War veterans, invited on the first journey with a first-class ticket
 - Balanced fight: [[Train Fight - Level 3]]
+
+## At the Table
+- Read-alouds for all nine tracks, in English and Hebrew: [[Session 1 - Read-Aloud]]
+- Everything on one screen, with the music: [[About the dashboard]]
 
 ## DM Reminders
 - Let the players establish their characters in the quiet moments
