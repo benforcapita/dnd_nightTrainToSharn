@@ -45,6 +45,11 @@ They are exhausted, wounded, and suddenly very important to some very dangerous 
 - **Act II (Scenes 4-6):** Rising tension, action, combat. The train is a pressure cooker.
 - **Act III (Scenes 7-9):** Climax and revelation. The shard. The escape. The weight of what they now carry.
 
+## Party
+- The party starts at **level 3**
+- They are Last War veterans, invited on the first journey with a first-class ticket
+- Balanced fight: [[Train Fight - Level 3]]
+
 ## DM Reminders
 - Let the players establish their characters in the quiet moments
 - Every NPC is hiding something — let them feel it
