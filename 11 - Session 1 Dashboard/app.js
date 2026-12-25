@@ -168,6 +168,46 @@ $("dlg").onclick = e => { if (e.target === $("dlg")) $("dlg").close(); };
 const label = r => r.querySelectorAll(".stack").forEach(t => { const h = [...t.rows[0].cells].map(c => c.textContent); t.querySelectorAll("tbody td").forEach(c => c.dataset.l = h[c.cellIndex] || ""); });
 const dice = r => r.querySelectorAll("code").forEach(c => { if (/\d+d\d+/.test(c.textContent)) { c.className = "die"; c.tabIndex = 0; c.setAttribute("role", "button"); } });
 
+/* ---------- session 1 visuals ---------- */
+const sceneArt = [
+  ["The Night Sharn Burned", "A many-handed silhouette looms over burning bridges and towers."],
+  ["Thronehold Station", "A rain-soaked queue gathers outside the glowing station hall."],
+  ["Boarding the Firefly", "The brass lightning rail crosses the new bridge on its maiden voyage."],
+  ["Dinner with Secrets", "Guests gather for a toast under warm lamps in the dining car."],
+  ["The Heist Begins", "Captain Ash steps through the dining-car door as the lights fail."],
+  ["Train Combat", "Raiders and guards clash among the overturned dining tables."],
+  ["The Statue Car", "A golden crack glows in a veiled basalt sentinel surrounded by cargo."],
+  ["Dawn in Sharn", "The Firefly approaches Sharn's stacked towers in the morning mist."]
+];
+const battleMaps = {
+  sharn: ["The creature over Sharn", "A skybridge links the two tower platforms. Open air separates the other edges; rubble offers cover."],
+  train: ["Firefly interior", "Lounge, dining and crew cars joined by narrow couplers, with furniture as cover. Use for either Scene 5 preset."],
+  roof: ["Firefly rooftops", "Flat roofs with a dining-car hatch and open sides. The two couplers are below roof level."],
+  cargo: ["Cargo car / second wave", "The cold cargo car connects crew quarters and the security car. Crates flank the center aisle; the tarp is by the wall."]
+};
+const mapsByScene = {0: ["sharn"], 4: ["train"], 5: ["train", "roof"], 6: ["cargo"]};
+const mapsByFight = {creature: ["sharn"], raiders: ["train", "roof"], deneith: ["train", "roof"], second: ["cargo"]};
+function mapButtons(keys = []) {
+  return keys.map(k => `<button data-map="${k}">${esc(battleMaps[k][0])} map</button>`).join("");
+}
+function showArt(i) {
+  const item = sceneArt[i];
+  if (!item) return;
+  open(item[0], `<figure class="visual"><img src="media/scene-${i}.webp" alt="${esc(item[1])}"><figcaption>${esc(item[1])}</figcaption></figure>`);
+}
+function showMap(key) {
+  const item = battleMaps[key];
+  if (!item) return;
+  const file = `media/map-${key}`;
+  const local = location.protocol === "file:";
+  const fileAction = local ? 'target="_blank" rel="noopener"' : 'download';
+  const verb = local ? "Open" : "Download";
+  open(item[0], `<div class="row visual-tools"><button data-motion aria-pressed="false">Animate map</button>
+    <a href="${file}.png" ${fileAction}>${verb} still (PNG)</a><a href="${file}.gif" ${fileAction}>${verb} loop (GIF)</a></div>
+    <figure class="visual map-visual"><div class="map-scroll" tabindex="0" aria-label="Battle map; scroll to pan on smaller screens"><img id="map-image" src="${file}.png" data-still="${file}.png" data-loop="${file}.gif" alt="${esc(item[1])}"></div>
+    <figcaption>1 square = 5 feet. ${esc(item[1])}</figcaption></figure>`);
+}
+
 /* ---------- scenes ---------- */
 const sayHTML = b => `<div class="say"><div class="bar">${b.label ? `<span>${esc(b.label)}</span>` : ""}${b.track != null ? `<button data-track="${b.track}">Play ${esc(D.tracks[b.track].title)}</button>` : ""}</div><div lang="en">${b.en}</div>${b.he ? `<div lang="he">${b.he}</div>` : ""}</div>`;
 const blockHTML = b => b.t === "say" ? sayHTML(b) : b.t === "he" ? `<div class="he" lang="he">${b.he}</div>` : `<div>${b.html}</div>`;
@@ -178,6 +218,7 @@ const VIEW = {
     let n = -1;
     $("view").innerHTML = `<div class="head"><h2>${esc(s.title)}</h2><div class="row">${s.tracks.map(t => `<button data-track="${t}">Play ${esc(D.tracks[t].title)}</button>`).join("")}${f.map(f => `<button data-load="${f.id}">Load: ${esc(f.name)}</button>`).join("")}<button data-big>Larger text</button></div></div>
       <p class="small soft">${i <= 1 ? "Draft. You haven't approved this scene yet." : "The read-aloud that goes with the music is a draft."}</p>
+      <div class="row visual-tools"><button data-art="${i}">Scene art</button>${mapButtons(mapsByScene[i])}</div>
       <ul class="beats">${s.beats.map((b, j) => `<li><label class="tick"><input type="checkbox" data-check="b${i}_${j}"><span>${esc(b)}</span></label></li>`).join("")}</ul>
       ${s.feel ? `<div class="feel"><b>${who ? "Only for " + esc(who) : "Only for the one who came back"}:</b> ${esc(s.feel)}</div>` : ""}
       <div class="jump">${s.s.map((x, j) => x.h && x.lv < 3 ? `<button data-jump="${j}">${esc(x.h.replace(/^\d+\. /, ""))}</button>` : "").join("")}</div>
@@ -262,6 +303,7 @@ function drawFight(force) {
   box.innerHTML = `<div class="row" style="justify-content:space-between"><h2 style="font-size:28px">${on ? "Round " + round : "Hit points"}</h2>${undo ? `<button data-undo>Undo</button>` : ""}</div>
     ${on ? `<p class="small soft">${esc(pre?.note || "")}</p><div class="row"><button data-next class="on grow">Next turn</button><button data-rollinit>Roll initiative</button></div>
       ${pre?.scene >= 5 ? `<div class="row" style="margin-top:8px"><button data-hazard class="grow">Initiative 20: roll the hazard</button></div>` : ""}` : `<div class="row">${D.fights.map(x => `<button data-load="${x.id}">${esc(x.name)}</button>`).join("")}</div>`}
+    ${on && pre ? `<div class="row visual-tools">${mapButtons(mapsByFight[pre.id])}</div>` : ""}
     ${list.map(c => { const later = c.joins > round, st = c.stat && D.stats[c.stat];
       return `<div class="${c.pc ? "pc" : "foe"} ${f.turn === c.k && on ? "turn" : ""} ${c.hp <= 0 || later ? "down" : ""}"><div class="row" style="justify-content:space-between"><button class="nm" ${c.pc ? `data-sheet="${c.pc}"` : st ? `data-stat="${esc(c.stat)}"` : "disabled"}>${esc(c.name)}</button><span class="hp">${c.hp}<small> / ${c.max}</small></span></div>${life(c.hp, c.max)}
       <div class="row meta small soft" style="margin-bottom:6px">${c.ac ? `<span>AC ${c.ac}</span>` : ""}${on ? `<label>Init <input type="number" inputmode="numeric" data-init="${c.k}" value="${c.init ?? ""}"></label>` : ""}${later ? `<span>Joins in round ${c.joins}</span>` : ""}${c.hp <= 0 ? "<span>Down</span>" : ""}${c.pc ? "" : `<button class="nm small" data-drop="${c.k}" style="margin-inline-start:auto;font-weight:400">Remove</button>`}</div>${hitRow(c.k.replace(":", "_"))}</div>`; }).join("")}
@@ -329,6 +371,14 @@ document.addEventListener("click", e => {
   else if (has("track")) playTrack(+d.track);
   else if (has("jump")) { const x = $("s" + d.jump); if (x.tagName === "DETAILS") x.open = true; x.scrollIntoView({ block: "start" }); }
   else if (has("big")) { document.body.classList.toggle("big"); c.classList.toggle("on"); }
+  else if (has("art")) showArt(+d.art);
+  else if (has("map")) showMap(d.map);
+  else if (has("motion")) {
+    const im = $("map-image"), moving = c.getAttribute("aria-pressed") === "true";
+    im.src = moving ? im.dataset.still : im.dataset.loop;
+    c.setAttribute("aria-pressed", String(!moving));
+    c.textContent = moving ? "Animate map" : "Pause animation";
+  }
   else if (has("load")) load(d.load);
   else if (has("hurt") || has("heal")) { const k = d.hurt || d.heal, v = Math.abs(parseInt($("amt_" + k).value) || 1); setHP(k, has("hurt") ? -v : v); }
   else if (has("undo")) { undo?.(); undo = null; drawFight(true); if (tab === "party") VIEW.party(); }
