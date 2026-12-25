@@ -8,10 +8,12 @@ tags:
 
 ## Overview
 The Firefly is [[House Orien]]'s newest lightning rail prototype — faster, sleeker, and more luxurious than anything that has come before.
+Its maiden voyage opens the first rail line ever to reach [[Thronehold]], over a new bridge. House Orien sells it as reconnecting the continent, since the [[Timeline|Mourning]] cut the lines through Cyre and left Khorvaire with two separate networks.
 It was built to symbolize unity after the [[Timeline|Last War]]. In reality, it symbolizes [[House Orien]]'s ambition to replace national identity with corporate loyalty.
 
 > **Hebrew / עברית:**
 > **גחלילית** היא אב-הטיפוס החדש ביותר של בית אוריין לרכבת הברקים — מהירה, חלקה, ומפוארת יותר מכל מה שהיה לפניה.
+> הנסיעה הראשונה שלה פותחת את קו הרכבת הראשון אל ת'רונהולד, על גשר חדש.
 > נבנתה כסמל לאחדות לאחר המלחמה האחרונה. במציאות, היא מסמלת את שאפתנות בית אוריין להחליף זהות לאומית בנאמנות תאגידית.
 
 ## Features
@@ -56,13 +58,13 @@ It was built to symbolize unity after the [[Timeline|Last War]]. In reality, it 
 
 ### 7. First Class Lounge
 - Leather sofas, reading library, string quartet
-- Lady [[Lady Elira ir'Orien|Elira]]'s unofficial throne room
+- Lady [[Lady Elira d'Orien|Elira]]'s unofficial throne room
 - A fire elemental in the hearth (controlled, expensive)
 
 ### 8. Passenger Cars
 - Standard accommodations
 - Most passengers are minor nobles, journalists, House functionaries
-- One car is almost entirely empty — "reserved for dignitaries who canceled"
+- One car is first-class cabins, almost entirely empty — "reserved for dignitaries who canceled". The veterans are given cabins here
 
 ### 9. Observation Car
 - Glass walls, panoramic views

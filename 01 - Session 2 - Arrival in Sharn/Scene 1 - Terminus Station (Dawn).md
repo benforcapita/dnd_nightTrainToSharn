@@ -21,7 +21,7 @@ The train pulls in. Battered. Smoke-stained. House Orien staff swarm the platfor
 
 ### Key Details
 - The party slips away from the station unnoticed — or nearly. A journalist asks one question too many. A Deneith guard watches them too long.
-- **Marshal Serik ir'Deneith** may acknowledge them — a nod, a warning, or an offer of "assistance" (surveillance)
+- **Marshal Serik d'Deneith** may acknowledge them — a nod, a warning, or an offer of "assistance" (surveillance)
 - **Professor Nymm** is nowhere to be seen. He vanished during the chaos. The party may wonder where he went.
 - The shard hums faintly as they step onto Sharn's stones — the city *reacts* to it somehow, or it reacts to the city
 

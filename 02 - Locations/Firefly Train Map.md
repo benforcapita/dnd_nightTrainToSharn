@@ -31,7 +31,7 @@ Combat and movement between cars creates tactical opportunities and hazards.
 
 ## Strategic Notes
 - **The Cargo Car** is the objective for both sides
-- **The Security Car** is where [[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]] makes his stand
+- **The Security Car** is where [[Marshal Serik d'Deneith|Serik]] makes his stand
 - **The Observation Car** is the safest place to retreat — and the most exposed
 - **The Engine** can be sabotaged to stop the train (or destroy it)
 

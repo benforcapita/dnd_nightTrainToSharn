@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Night Train to Sharn</title>
+<meta name="claude:search" content="A game master's dashboard for running session 1 of Night Train to Sharn, an Eberron D&D campaign. It holds the scenes with read-aloud text in English and Hebrew, a looping soundtrack player, a fight and hit point tracker, character sheets, people, random tables, dice and notes. Dark mahogany look, with the scenes drawn as the cars of a train. Also called a GM screen or DM screen.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Federo&family=Frank+Ruhl+Libre:wght@400;500;700&family=Heebo:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#2a1013;--deep:#1d0a0d;--panel:#3a191c;--line:#5d3033;--ink:#f8ebdf;--soft:#d3b5a6;--bolt:#9bd8ff;--brass:#e2bd78;--bad:#ff9c8a;--ui:Heebo,system-ui,sans-serif;--read:"Frank Ruhl Libre",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--ui);overflow-x:clip;padding-bottom:calc(150px + env(safe-area-inset-bottom,0px))}
+h1,h2,h3{font-family:Federo,var(--read);font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+button,input,textarea,select{font:inherit;color:inherit}
+button{background:var(--panel);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:6px 14px;cursor:pointer}
+button:hover{border-color:var(--brass)}
+button[aria-pressed=true],button.on{background:var(--bolt);border-color:var(--bolt);color:#10222e;font-weight:500}
+:focus-visible{outline:3px solid var(--bolt);outline-offset:2px}
+input,textarea,select{background:var(--deep);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:8px 10px;font-size:16px}
+textarea{width:100%;min-height:160px;resize:vertical;unicode-bidi:plaintext}
+p,li,td,textarea{unicode-bidi:plaintext}
+p{margin:.5em 0}ul,ol{margin:.5em 0;padding-inline-start:1.3em}li{margin:.25em 0}
+code{font:500 .95em var(--ui);color:var(--bolt);overflow-wrap:anywhere}
+code.die{cursor:pointer;text-decoration:underline dotted;text-underline-offset:4px;padding:6px 2px}
+[hidden]{display:none!important}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.soft{color:var(--soft)}.small{font-size:14px}
+.grow{flex:1}
+
+/* the train */
+header{background:var(--deep);padding-top:18px}
+.top{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
+.top h1{font-size:clamp(26px,4vw,38px)}
+#clock{font-variant-numeric:tabular-nums}
+.train{display:flex;align-items:flex-end;gap:6px;overflow-x:auto;padding:22px max(16px,3vw) 0;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.train svg{flex:none;width:112px;height:76px}
+.car{flex:1 0 104px;min-height:76px;border:0;border-radius:12px 12px 4px 4px;background:linear-gradient(#5b2629,#451b1e);padding:9px 10px 8px;text-align:start;border-bottom:4px solid var(--brass);position:relative}
+.car i{display:flex;gap:5px;margin-bottom:8px}
+.car i b{flex:1;height:22px;border-radius:5px 5px 2px 2px;background:#200b0e}
+.car span{font-size:15px;font-weight:500;white-space:nowrap}
+.car.done i b{background:#7b4a3a}
+.car[aria-current=true]{background:linear-gradient(#7d3a35,#5c2629)}
+.car[aria-current=true] i b{background:#ffe9b8}
+.stones{height:16px;margin-top:3px;background:radial-gradient(circle at 50% 50%,var(--bolt) 0 3px,transparent 3.6px) 0 0/28px 16px repeat-x;border-top:2px solid var(--bolt)}
+
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-block:8px}
+nav button{flex:none;background:none;border-color:transparent}
+nav button.on{background:var(--bolt)}
+main{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;padding-block:22px}
+aside{display:none}body[data-tab=fight] aside{display:block}body[data-tab=fight] #view{display:none}
+@media(min-width:1080px){main{grid-template-columns:minmax(0,1fr) 392px}aside,body[data-tab=fight] aside{display:block}#t-fight{display:none}
+aside>div{position:sticky;top:70px;max-height:calc(100vh - 210px);overflow-y:auto;padding-inline-end:6px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}}
+
+/* scene */
+.head{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:end;justify-content:space-between;margin-bottom:14px}
+.head h2{font-size:clamp(30px,5vw,46px)}
+.feel{border:1px solid var(--bolt);border-radius:10px;padding:10px 14px;margin:14px 0}
+.feel b{color:var(--bolt)}
+.beats{list-style:none;padding:0;margin:14px 0;columns:2 280px;column-gap:24px}
+.beats li{break-inside:avoid;margin:0}
+label.tick{display:flex;gap:10px;align-items:flex-start;padding:8px 0;cursor:pointer;min-height:44px}
+label.tick input{appearance:none;flex:none;width:24px;height:24px;min-height:0;padding:0;border-radius:6px;margin:0}
+label.tick input:checked{background:var(--bolt) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='%2310222e' stroke-width='3'/%3E%3C/svg%3E") center/20px;border-color:var(--bolt)}
+label.tick input:checked+span{color:var(--soft);text-decoration:line-through}
+.jump{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:6px;scrollbar-width:none}
+.jump button{flex:none;min-height:40px;font-size:15px}
+details.sec{border-top:1px solid var(--line)}
+details.sec>summary{cursor:pointer;padding:14px 0;font:400 23px/1.15 Federo,var(--read);list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary::after{content:"+";color:var(--brass)}details.sec[open]>summary::after{content:"–"}
+details.sec>div{padding-bottom:18px;max-width:760px}
+h2.part{font-size:28px;margin:30px 0 10px;color:var(--brass)}
+.say{background:#f5e6d3;color:#2a1013;border-radius:10px;padding:16px 20px;margin:14px 0;font:400 20px/1.6 var(--read)}
+.say p{margin:.4em 0}
+.say [lang=he]{direction:rtl;text-align:right}
+.say [lang=en]+[lang=he]{border-top:1px solid #cfae94;margin-top:12px;padding-top:12px}
+.say .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font:500 15px var(--ui);margin-bottom:6px}
+.say .bar:empty{display:none}
+.say button{background:#2a1013;color:#f8ebdf;border-color:#2a1013}
+body[data-lang=en] [lang=he],body[data-lang=he] .say [lang=en]{display:none}
+body[data-lang=he] .say [lang=en]+[lang=he]{border:0;margin:0;padding:0}
+.big .say{font-size:27px;line-height:1.65}
+.he{direction:rtl;text-align:right;color:var(--soft);font:400 17px/1.6 var(--read)}
+.scroll{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%}th,td{text-align:start;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--brass);font-weight:500}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:block;padding:8px 0;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0}.stack td::before{content:attr(data-l) " ";color:var(--brass);font-size:14px;margin-inline-end:4px}.stack td:empty{display:none}}
+
+/* music */
+.tracks{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin:16px 0}
+.tracks button{text-align:start;padding:14px;min-height:112px;display:grid;align-content:space-between;gap:8px}
+.tracks b{font:400 22px/1.1 Federo,var(--read);display:block}
+.tracks button.on .soft{color:#10222e}
+#bar{position:fixed;inset:auto 0 0;z-index:9;background:#12262f;border-top:2px solid var(--bolt);padding:10px max(16px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px))}
+#bar .in{max-width:1240px;margin:auto;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 14px;align-items:center}
+#bar svg{display:block;margin:auto}#bar button{background:#1d3a47;border-color:#34596a;min-width:44px;padding:6px 10px}
+#bar button.on{background:var(--bolt)}
+#play{width:56px;height:56px;border-radius:50%!important;background:var(--bolt)!important;color:#10222e;font-size:20px;padding:0}
+#now{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:500}
+.time{font-size:14px;font-variant-numeric:tabular-nums;color:#b9d6e3;white-space:nowrap}
+input[type=range]{appearance:none;width:100%;min-height:28px;height:28px;background:none;border:0;padding:0;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(var(--bolt),var(--bolt)) 0/var(--p,0%) 100% no-repeat #34596a}
+input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:#34596a}input[type=range]::-moz-range-progress{height:6px;background:var(--bolt);border-radius:3px}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:20px;height:20px;border-radius:50%;background:#fff;margin-top:-7px}
+#bar .seek{grid-column:1/-1;display:flex;gap:10px;align-items:center}
+@media(max-width:560px){#bar .opt{grid-column:1/-1;justify-content:space-between}}
+
+/* fight and party */
+.pc,.foe{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0;background:var(--panel)}
+.foe.turn,.pc.turn{border-color:var(--bolt);box-shadow:inset 0 0 0 1px var(--bolt)}
+.down{opacity:.55}
+.nm{font-weight:700;background:none;border:0;padding:0;min-height:32px;text-align:start}
+button.nm:not([disabled]){text-decoration:underline dotted;text-underline-offset:4px}
+.hp{font:400 30px/1 Federo,var(--read)}.hp small{font:400 15px var(--ui);color:var(--soft)}
+.life{height:6px;border-radius:3px;background:var(--deep);margin:8px 0;overflow:hidden}.life i{display:block;height:100%;background:var(--brass)}.life i.low{background:var(--bad)}
+.hit{display:grid;grid-template-columns:64px 1fr 1fr;gap:6px}.hit input{text-align:center;padding:6px}
+.foe .meta input{width:64px;min-height:36px;padding:4px;text-align:center}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card h3{font-size:27px}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:10px 0;text-align:center}.nums div{background:var(--deep);border-radius:8px;padding:6px 2px}.nums b{display:block;font:400 22px/1.2 Federo,var(--read)}
+.pips{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;justify-content:space-between;margin:2px 0}
+.pips button{width:32px;min-width:32px;min-height:32px;height:32px;border-radius:50%;padding:0;margin-inline-start:6px;background:var(--deep)}.pips button.on{background:var(--brass);border-color:var(--brass)}
+.dice{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+#roll{font:400 24px/1.25 Federo,var(--read);min-height:34px;margin:8px 0}
+.result{background:var(--panel);border-radius:10px;padding:14px 18px;margin:12px 0;border:1px solid var(--brass)}
+.res button{display:block;width:100%;text-align:start;margin:6px 0}
+dialog{background:var(--bg);color:var(--ink);border:1px solid var(--brass);border-radius:14px;padding:18px;width:min(760px,94vw);max-height:88vh;overflow:auto}
+dialog::backdrop{background:#0d0304cc}
+dialog img{width:100%;display:block;margin:10px 0;border-radius:6px;background:#fff}
+#toast{position:fixed;inset:auto 16px calc(170px + env(safe-area-inset-bottom,0px));z-index:12;max-width:420px;margin:auto;background:#f5e6d3;color:#2a1013;border-radius:10px;padding:12px 16px;font-weight:500;text-align:center}
+@media(prefers-reduced-motion:no-preference){.car,button{transition:background .15s,border-color .15s}}
+</style>
+</head>
+<body data-tab="scene" data-lang="both">
+<header>
+  <div class="wrap top">
+    <h1>Night Train to Sharn</h1>
+    <div class="row">
+      <button id="clockb" aria-label="Start or pause the session clock"><span id="clock">Start clock</span></button>
+      <select id="lang" aria-label="Read-aloud language"><option value="both">English and Hebrew</option><option value="en">English</option><option value="he">עברית</option></select>
+      <claude-share></claude-share>
+    </div>
+  </div>
+  <div class="train" id="train" role="group" aria-label="Scenes"></div>
+  <div class="stones" aria-hidden="true"></div>
+</header>
+<nav><div class="wrap" id="tabs"></div></nav>
+<main class="wrap">
+  <section id="view" aria-live="off"><p>Loading the session notes.</p></section>
+  <aside aria-label="Fight and hit points"><div id="fight"></div></aside>
+</main>
+<div id="bar">
+  <div class="in">
+    <div class="row"><button id="prev" aria-label="Previous track"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 5v14L3 12zM21 5v14l-9-7z"/></svg></button><button id="play" aria-label="Play"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></button><button id="next" aria-label="Next track"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M3 5l9 7-9 7zM12 5l9 7-9 7z"/></svg></button></div>
+    <div><div id="now">Pick a track</div><div class="time" id="state">Loops until you stop it</div></div>
+    <div class="row opt"><button id="loop" class="on">Loop track</button><button id="part">Loop a part</button><input type="range" id="vol" min="0" max="100" value="80" aria-label="Volume" style="width:96px"></div>
+    <div class="seek"><span class="time" id="t0">0:00</span><input type="range" id="seek" min="0" max="1000" value="0" aria-label="Position in the track"><span class="time" id="t1">0:00</span></div>
+  </div>
+</div>
+<div id="toast" role="status" hidden></div>
+<dialog id="dlg"><div class="row" style="justify-content:space-between"><h2 id="dt" style="font-size:28px"></h2><button id="dx">Close</button></div><div id="db"></div></dialog>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

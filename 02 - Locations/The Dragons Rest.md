@@ -11,7 +11,7 @@ tags:
 ## Overview
 A three-story tavern built into the span of **Bridge 47** — one of Sharn's countless connector bridges between towers. The Dragon's Rest occupies the bridge itself, with entrances on both sides: one in **Bazaar (Middle Dura)** and one in **Firelight (Lower Menthis)**. It is simultaneously a neighborhood pub, a smuggler's dream, and the worst building on the block to defend.
 
-The party receives the deed after the Firefly incident — either as guilt-compensation from House Orien, a gift from Lady Elira ir'Orien, or as a reward from a grateful NPC whose life they saved on the train.
+The party receives the deed after the Firefly incident — either as guilt-compensation from House Orien, a gift from Lady Elira d'Orien, or as a reward from a grateful NPC whose life they saved on the train.
 
 ## The Building
 

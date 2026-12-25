@@ -44,7 +44,7 @@ tags:
 **Situation:** After the battle, multiple parties want the shard. Players must navigate a tense standoff.
 - **DC 15 Persuasion** — propose a compromise
 - **DC 14 Deception** — bluff about having backup
-- **DC 13 Insight** — read [[Captain Ash|Ash]]'s or [[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]]'s true intentions
+- **DC 13 Insight** — read [[Captain Ash|Ash]]'s or [[Marshal Serik d'Deneith|Serik]]'s true intentions
 - **DC 16 Intimidation** — force a party to back down
 - **Success:** Standoff resolves without further bloodshed
 - **Failure:** Combat resumes. Possibly fatal for someone.

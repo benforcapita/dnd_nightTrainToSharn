@@ -24,7 +24,7 @@ The party becomes entangled with:
 - A break-in at the players' lodgings
 - An offer from [[The Aurum]] they can't refuse
 - A [[Sharn|Morgrave]] researcher who knows too much — and dies for it
-- [[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]] reappears, either as ally or hunter
+- [[Marshal Serik d'Deneith|Serik]] reappears, either as ally or hunter
 
 **Status:** Sessions 2-6
 

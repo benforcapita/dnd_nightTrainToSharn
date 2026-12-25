@@ -8,7 +8,7 @@ tags:
 # House Orien
 
 ## Overview
-The House of [[Khorvaire Interactive Map|Passage]]. Mark of the Beast ( unicorn / ראם ). Masters of transportation, communication, and logistics across [[Khorvaire Interactive Map|Khorvaire]].
+The House of [[Khorvaire Interactive Map|Passage]]. Mark of Passage, unicorn crest ( חד קרן ). Masters of transportation, communication, and logistics across [[Khorvaire Interactive Map|Khorvaire]].
 If House Orien wanted to, they could stop the continent. Every train, every courier, every message — they touch it all.
 
 ## Philosophy
@@ -23,9 +23,9 @@ Actually: replacing national infrastructure with corporate dependency.
 - Sees the players as either assets or threats
 
 ## Key Members
-- **[[Lady Elira ir'Orien|Elira] ir'Orien|Elira]] ir'Orien]]** — ambitious, rising star
+- **[[Lady Elira d'Orien]]** — ambitious, rising star
 - **Patriarch Yoren d'Orien** — old, cautious, suspects something went wrong
 - **Quartermaster Vex** — knows where everything is; dangerous if bribed
 
 ## Hebrew Name Note
-> **בית אוריין** — בית המעבר. סימן החיה (ראם). אדוני התחבורה, התקשורת, והלוגיסטיקה ברחבי חורוויר.
+> **בית אוריין** — בית המעבר. סימן המעבר, חד קרן. אדוני התחבורה, התקשורת, והלוגיסטיקה ברחבי חורוויר.

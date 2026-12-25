@@ -102,7 +102,7 @@ The user's existing factions are also active throughout:
 - **House Deneith:** Marshal Serik is hunting the truth — and his superiors are hunting the party.
 - **The Twelve:** Cipher is watching. Always. The shard is a research opportunity they won't ignore.
 - **The Aurum:** Lord Vex offers to buy the schema when the party finds it. He'll even let them name their price. He's also bribing their staff.
-- **The Raiders:** Ash (if alive) knows something about the Dhakaani that no one else does. He's willing to share — if the party helps him first.
+- **The Raiders:** Ash (if alive) still wants to hurt the Houses, and now knows he was used to do it. He'll trade favors with the party.
 - **The Lord of Blades (distant):** Not yet directly involved. But warforged NPCs are reporting to him. He's aware of the shard. He's aware of Duur'Sharaat. He's waiting.
 - **The Emerald Claw (distant):** Keeper Malachi has agents in Sharn. They're watching the faction war with professional interest. Undead don't rush.
 

@@ -15,7 +15,7 @@ The Aurum does not fight wars. They buy the people who do.
 They collect artifacts, information, and influence like other people collect stamps.
 
 ## Role in the Campaign
-- Probably tipped off [[Captain Ash]] about [[The Statue]]
+- Probably pointed [[Captain Ash]] at the crate, without saying it held [[The Statue]]
 - Want the shard for leverage, not power
 - Will approach the players with "generous offers"
 - Cannot be trusted — but their information is always accurate

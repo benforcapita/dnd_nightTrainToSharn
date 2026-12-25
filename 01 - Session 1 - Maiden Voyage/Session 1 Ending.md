@@ -21,21 +21,21 @@ The train is battered. Windows are broken. Blood has been mopped but not fully c
 According to the [[Sharn]] Inquisitive morning edition:
 - "Terrorist sympathizers attempted to sabotage [[The Firefly]]'s maiden voyage"
 - "[[House Deneith]] security repelled the attack with minimal casualties"
-- "[[Lady Elira ir'Orien|Elira] ir'Orien|Elira]] ir'Orien]] praised for her courage under fire"
+- "[[Lady Elira d'Orien]] praised for her courage under fire"
 - "No valuable cargo was reported missing"
 - "[[The Firefly]] will resume service next week"
 
 **A lie. Every word.**
 
 > **Hebrew / עברית:**
-> **מה קרה רשמית:** לפי מהדורת הבוקר של שארן אינקוויזיטיב: "סימפטיזנטים טרוריסטים ניסו לחבל בנסיעת הבכורה של גחלילית", "כוחות הביטחון של בית דינית דחו את ההתקפה עם מספר קטן של נפגעים", "ליידי אלירה איר'אוריין זכתה לשבחים על אומץ ליבה תחת אש", "לא דווח על מטען יקר שנעלם", "גחלילית תחודש שירות בשבוע הבא". **שקר. כל מילה.**
+> **מה קרה רשמית:** לפי מהדורת הבוקר של שארן אינקוויזיטיב: "סימפטיזנטים טרוריסטים ניסו לחבל בנסיעת הבכורה של גחלילית", "כוחות הביטחון של בית דינית דחו את ההתקפה עם מספר קטן של נפגעים", "ליידי אלירה ד'אוריין זכתה לשבחים על אומץ ליבה תחת אש", "לא דווח על מטען יקר שנעלם", "גחלילית תחודש שירות בשבוע הבא". **שקר. כל מילה.**
 
 ## What Actually Happened
 - The players have [[The Siberys Shard]] hidden on their persons
 - [[Captain Ash]] escaped, was captured, or died — depending on player choices
 - At least three Deneith guards are dead
 - [[Professor Nymm]] vanished during the chaos (he knows something)
-- Lady [[Lady Elira ir'Orien|Elira] ir'Orien|Elira]] is already writing letters to powerful people
+- Lady [[Lady Elira d'Orien|Elira]] is already writing letters to powerful people
 - [[House Orien]] will conduct a quiet internal investigation
 - Someone — not the players — tipped off [[The Raiders]]. That someone is still out there.
 

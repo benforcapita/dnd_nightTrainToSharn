@@ -71,7 +71,7 @@ During the questing week, the party learns how Sharn's wards connect. Drop these
 
 - *"Bazaar takes 12 minutes. Long enough to notice the halfling in the corner hasn't blinked once. Tyrant watcher, or just weird?"*
 - *"Firelight at dusk. Every street corner has a different kind of trouble — Boromar game, a Daask shakedown, a Tyrant identity exchange. You're learning to read the signs."*
-- *"A skycoach passes overhead, close enough to see the passengers. Lady Elira ir'Orien. She doesn't see you. She's arguing with someone — a cloaked figure. The skycoach banks and vanishes into Upper Central."*
+- *"A skycoach passes overhead, close enough to see the passengers. Lady Elira d'Orien. She doesn't see you. She's arguing with someone — a cloaked figure. The skycoach banks and vanishes into Upper Central."*
 - *"The Cogs are a different city beneath the city. Hot, loud, dark except for forge-fires and everbright lanterns strung like festival lights. Every shadow could be a Daask monster. Every foreman could be on someone's payroll. You don't belong here — and everyone knows it."*
 
 ### Financial Progress Tracker

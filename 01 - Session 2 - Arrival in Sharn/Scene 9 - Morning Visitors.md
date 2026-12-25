@@ -50,7 +50,7 @@ Based on Session 1 choices, one faction makes early contact. This is a *taste* o
 - **Corrin Delmaco (Boromar):** A note delivered by a well-dressed halfling child. *"Heard about the train. Heard you handled yourselves. The Boromar Clan values capable people. Let's talk when you're settled. — C.D."*
 - **Niho Koi (Daask):** No note. No emissary. But when the party looks out the south windows that night, a massive silhouette stands on the opposite bridge. Watching. It doesn't move. It doesn't blink. Then it's gone.
 - **Leara (Tyrants):** Vara the shifter stops by with a basket of bread — "from the community." She's warm, friendly, and asks too many questions about where the party came from and what they're carrying.
-- **Marshal Serik ir'Deneith:** A formal letter. *"House Deneith extends its protection to all legitimate businesses in Sharn. Given recent events, we recommend you register your establishment with our Security Directorate. A representative will visit next week."*
+- **Marshal Serik d'Deneith:** A formal letter. *"House Deneith extends its protection to all legitimate businesses in Sharn. Given recent events, we recommend you register your establishment with our Security Directorate. A representative will visit next week."*
 
 ---
 

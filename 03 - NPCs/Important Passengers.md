@@ -50,7 +50,7 @@ These passengers can be allies, complications, or red herrings.
 - **Hebrew Voice:** Literal, precise, occasional dry jokes that land perfectly
 
 **Quote:**
-> *"I have calculated the probability of this train exploding. It is higher than Lady [[Lady Elira ir'Orien|Elira] ir'Orien|Elira]] would prefer. I told her. She smiled. I do not understand human expressions, but I believe that was the wrong one."*
+> *"I have calculated the probability of this train exploding. It is higher than Lady [[Lady Elira d'Orien|Elira]] would prefer. I told her. She smiled. I do not understand human expressions, but I believe that was the wrong one."*
 
 **Hebrew:**
 > *"חישבתי את הסתברות הפיצוץ של רכבת זו. היא גבוהה יותר ממה שליידי אלירה הייתה מעדיפה. אמרתי לה. היא חייכה. אני לא מבין הבעות אנושיות, אך אני מאמין שזו הייתה ההבעה הלא נכונה."*

@@ -88,7 +88,7 @@ The party has likely allied with one faction patron during Sessions 4-8. That pa
 
 These NPCs aren't tied to faction patronage. They join the defense because of personal loyalty — or personal agendas.
 
-### Marshal Serik ir'Deneith
+### Marshal Serik d'Deneith
 **Relationship trigger:** The party earned Serik's respect (not his obedience — his *respect*). This happens if they acted with integrity, protected civilians, and showed him they're not just mercenaries.
 
 **Siege benefit — The Marshal's Choice:**
@@ -115,7 +115,7 @@ These NPCs aren't tied to faction patronage. They join the defense because of pe
 - During the siege, Nymm hides in the cellar with the shard (if the party entrusts it to him). He casts *identify* on it one more time and learns something new: the shard is not just a power source. It carries the consciousness-imprint of the Forge-Warden. The voice in the dreams is real.
 - **Complication:** Nymm is not a fighter. If enemies reach the cellar, he has *invisibility* and *mirror image* prepared — but he'll flee rather than fight. The party must decide if they trust him with the shard.
 
-### Lady Elira ir'Orien
+### Lady Elira d'Orien
 **Relationship trigger:** The party stayed on good terms with Elira, didn't expose her role in the Firefly incident, and kept her reputation intact.
 
 **Siege benefit — The Exit Strategy:**

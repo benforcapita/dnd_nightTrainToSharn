@@ -37,26 +37,29 @@ But beneath it all: a faint vibration, like the train is *hungry*.
 > אך כשהם חושבים שאף אחד לא רואה, החיוכים שלהם נסדקים. עיניהם מוצאות את קרון המטען. והם נראים מפחדים."*
 
 ## Key Locations Shown
-- **First Class Lounge** — where Lady [[Lady Elira ir'Orien|Elira] ir'Orien|Elira]] holds court
+- **First Class Lounge** — where Lady [[Lady Elira d'Orien|Elira]] holds court
 - **Dining Car** — silver service, crystal, uncomfortable stares
-- **Passenger Cars** — the players' assigned seats, surprisingly comfortable
+- **First Class Cabins** — the veterans' ticket is first class, so the players get private cabins in the car set aside for dignitaries who canceled
+- **Passenger Cars** — ordinary seats, full of people who notice where the veterans are being led
 - **Observation Car** — glass walls, stunning views, a place to breathe
 - **Cargo Car** — locked, guarded, *interesting*
 
 ## NPCs Introduced
-- **[[Lady Elira ir'Orien|Elira] ir'Orien|Elira]] ir'Orien]]** — welcoming speech, practiced warmth
-- **[[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]] ir'Deneith]]** — security briefing, cold efficiency
+- **[[Lady Elira d'Orien]]** — welcoming speech, practiced warmth
+- **[[Marshal Serik d'Deneith]]** — security briefing, cold efficiency
 - **[[Professor Nymm]]** — eccentric scholar, obsessed with the cargo
 - Various servants, guards, and aristocratic passengers
 
 ## Seeds Planted
+- An attendant checks the players' first-class tickets twice, then apologizes a little too warmly
+- The name cards on their cabin doors still show the dignitaries who never came
 - A nervous clerk drops papers near the cargo manifest
 - [[Professor Nymm]] asks players if they "feel anything unusual" near the cargo car
 - A [[House Deneith]] guard whispers to another: "The array is unstable."
 - A passenger complains about the cold in car 4 — the cargo car
 
 ## Transition to Scene 3
-The train shudders once — a deep, resonant lurch — and then glides forward. [[Thronehold Station]] falls away. [[The Firefly]] is underway.
+The train shudders once — a deep, resonant lurch — and then glides forward. [[Scene 1 - Thronehold Station|Thronehold Station]] falls away, and for one long minute there is only the new bridge and the black water under it. No train has ever crossed here before. [[The Firefly]] is underway.
 
 > **Hebrew / עברית:**
-> *הרכבת רועדת פעם — תזוזה עמוקה ומהדהדת — ואז נעה קדימה חלקית. תחנת ת'רונהולד נעלמת. גחלילית בדרכה.*
+> *הרכבת רועדת פעם — תזוזה עמוקה ומהדהדת — ואז נעה קדימה חלקית. תחנת ת'רונהולד נעלמת, ולדקה ארוכה יש רק את הגשר החדש ואת המים השחורים מתחתיו. אף רכבת לא עברה כאן קודם. גחלילית בדרכה.*

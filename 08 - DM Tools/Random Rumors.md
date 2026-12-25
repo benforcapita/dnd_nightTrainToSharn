@@ -11,9 +11,9 @@ Roll d20 or choose. Some rumors are true. Some are partially true. Some are lies
 
 ## Rumors About [[The Firefly]]
 1. *"[[The Firefly]]'s conductor stones are bound with a forbidden elemental — not air, but something that fell from the sky."* **(False — but the stones ARE unstable)**
-2. *"Lady [[Lady Elira ir'Orien|Elira] ir'Orien|Elira]] isn't Orien by blood. She's a foundling the patriarch took pity on."* **(False — but she is new money, not old blood)**
+2. *"Lady [[Lady Elira d'Orien|Elira]] isn't Orien by blood. She's a foundling the patriarch took pity on."* **(False — but she is new money, not old blood)**
 3. *"The cargo manifest lists 'archaeological specimens,' but the guards call it 'the package.' Everyone on the crew knows it's something else."* **(True)**
-4. *"Marshal [[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]] killed his own unit in the war. That's why he works for Deneith now — no one else would take him."* **(False — but he did lose his unit)**
+4. *"Marshal [[Marshal Serik d'Deneith|Serik]] killed his own unit in the war. That's why he works for Deneith now — no one else would take him."* **(False — but he did lose his unit)**
 
 ## Rumors About [[Sharn]]
 5. *"The City Watch found three bodies in [[Sharn|The Cogs]] last week. Each one had a dragonshard fragment embedded in their chest. Not placed. Grown."* **(Partially true — [[The Twelve]] is experimenting)**
@@ -28,9 +28,9 @@ Roll d20 or choose. Some rumors are true. Some are partially true. Some are lies
 12. *"Karrnath's undead soldiers aren't volunteers. They're deserters. Reanimated as punishment."* **(Partially true)**
 
 ## Rumors About the Shard
-13. *"[[The Siberys shard|Siberys shard]s don't just enhance magic. They remember it. Every spell ever cast near one is recorded in the crystal."* **(Unknown — but [[Professor Nymm]] believes this)**
+13. *"[[The Siberys Shard|Siberys shard]]s don't just enhance magic. They remember it. Every spell ever cast near one is recorded in the crystal."* **(Unknown — but [[Professor Nymm]] believes this)**
 14. *"The dragons of Argonnessen have agents in every House. They're watching the shard. They're watching you."* **(Partially true)**
-15. *"Someone in [[Sharn]] has already built a weapon using a [[The Siberys shard|Siberys shard]. It melted an entire district. The Watch covered it up."* **(False — but House Cannith has tried)**
+15. *"Someone in [[Sharn]] has already built a weapon using a [[The Siberys Shard|Siberys shard]]. It melted an entire district. The Watch covered it up."* **(False — but House Cannith has tried)**
 16. *"The shard isn't a stone. It's an egg."* **(Almost certainly false — but what if?)**
 
 ## Rumors About the Players

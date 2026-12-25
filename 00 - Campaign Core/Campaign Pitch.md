@@ -9,7 +9,7 @@ tags:
 ## Pitch
 Two years after the [[Timeline|Last War]], a group of struggling veterans are invited aboard the maiden voyage of [[The Firefly]] — [[House Orien]]'s newest lightning rail prototype.
 The train promises speed, luxury, and a fresh start in [[Sharn]], the City of Towers.
-But midway through the journey, [[The Firefly]] is attacked by a professional raider crew attempting to steal an ancient [[The Statue|Dhakaani]] statue secretly hiding a [[The Siberys shard|Siberys shard]|Siberys Dragonshard Fragment]].
+But midway through the journey, [[The Firefly]] is attacked by a professional raider crew attempting to steal an ancient [[The Statue|Dhakaani]] statue secretly hiding a [[The Siberys Shard|Siberys Dragonshard Fragment]].
 After surviving the heist, the party becomes entangled in a growing web of conspiracies, dragonmarked politics, criminal organizations, and ancient mysteries tied to the future of [[Khorvaire Interactive Map|Khorvaire]] itself.
 
 > **Hebrew / עברית:**

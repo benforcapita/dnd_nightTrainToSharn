@@ -16,13 +16,14 @@ tags:
 - Build tension slowly before the explosion
 
 ## The Dinner Bell
-An hour into the journey, a formal dinner is announced in the Dining Car. Players are "honored guests" at a table near Lady [[Lady Elira ir'Orien|Elira] ir'Orien|Elira]]. The nobles at the surrounding tables do not hide their disdain.
+An hour into the journey, a formal dinner is announced in the Dining Car. Players are "honored guests" at a table near Lady [[Lady Elira d'Orien|Elira]]. The nobles at the surrounding tables do not hide their disdain.
+Their first-class ticket also opens the First Class Lounge. Nobody can turn them away, and everybody would like to.
 
 > **Hebrew / עברית:**
 > **צלצול ארוחת הערב:** שעה לתוך הנסיעה, ארוחה רשמית מוכרזת בקרון האוכל. השחקנים הם "אורחים מכובדים" ליד שולחן ליד ליידי אלירה. האצילים בשולחנות מסביב לא מסתירים את בוזם.
 
-## Encounter 1: Lady [[Lady Elira ir'Orien|Elira] ir'Orien|Elira]]'s Welcome
-**[[Lady Elira ir'Orien|Elira] ir'Orien|Elira]] ir'Orien]]** rises to give a toast. Her voice is smooth, practiced, warm — and entirely false.
+## Encounter 1: Lady [[Lady Elira d'Orien|Elira]]'s Welcome
+**[[Lady Elira d'Orien]]** rises to give a toast. Her voice is smooth, practiced, warm — and entirely false.
 
 **Toast:**
 > *"To the brave men and women who gave everything for peace. [[House Orien]] remembers. [[Khorvaire Interactive Map|Khorvaire]] remembers. And [[The Firefly]] carries us all — together — toward a brighter future."*
@@ -32,7 +33,7 @@ An hour into the journey, a formal dinner is announced in the Dining Car. Player
 
 **What Players Might Notice:**
 - She never specifies *which* peace or *whose* future
-- She glances at Marshal [[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]] after mentioning "remembers"
+- She glances at Marshal [[Marshal Serik d'Deneith|Serik]] after mentioning "remembers"
 - Her wine glass barely touches her lips
 
 ## Encounter 2: [[Professor Nymm]]'s Obsession
@@ -50,14 +51,14 @@ An hour into the journey, a formal dinner is announced in the Dining Car. Player
 **Hebrew:**
 > *"הדהאקאנים לא יצרו אמנות. הם יצרו אזהרות. מישהו היה צריך לקרוא את האזהרה."*
 
-## Encounter 3: Marshal [[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]]'s Warning
-**[[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]] ir'Deneith]]** finds the players alone. No preamble.
+## Encounter 3: Marshal [[Marshal Serik d'Deneith|Serik]]'s Warning
+**[[Marshal Serik d'Deneith]]** finds the players alone. No preamble.
 
 **Dialogue:**
-> *"You're being watched. Not by me — I don't care what you've done. But there are others on this train who are not what they seem. Stay in your seats. Don't wander. And if you see anything unusual near the cargo car, you tell me. Not Lady [[Lady Elira ir'Orien|Elira] ir'Orien|Elira]]. Me."*
+> *"You're being watched. Not by me — I don't care what you've done. But there are others on this train who are not what they seem. Stay in your cabins. Don't wander. And if you see anything unusual near the cargo car, you tell me. Not Lady [[Lady Elira d'Orien|Elira]]. Me."*
 
 **Hebrew:**
-> *"אתם נצפים. לא על ידי — אני לא אכפת לי מה שעשיתם. אך יש אחרים על רכבת זו שאינם מה שנראה. הישארו במושבים שלכם. אל תשוטטו. ואם תראו משהו בלתי רגיל ליד קרון המטען, תגידו לי. לא לליידי אלירה. לי."*
+> *"אתם נצפים. לא על ידי — אני לא אכפת לי מה שעשיתם. אך יש אחרים על רכבת זו שאינם מה שנראה. הישארו בתאים שלכם. אל תשוטטו. ואם תראו משהו בלתי רגיל ליד קרון המטען, תגידו לי. לא לליידי אלירה. לי."*
 
 ## Encounter 4: The Veteran at the Bar
 A **drunk veteran** (not one of the players) sits at the lounge bar, muttering.
