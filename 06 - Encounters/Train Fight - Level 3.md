@@ -8,7 +8,7 @@ tags:
 ---
 # Train Fight - Level 3
 
-Runs [[Scene 5 - Train Combat]] for **three level 3 characters**. [[Captain Ash]] and [[Marshal Serik ir'Deneith]] keep their full statblocks for later sessions. Use the lighter numbers below for this fight only.
+Runs [[Scene 5 - Train Combat]] for **three level 3 characters**. [[Captain Ash]] and [[Marshal Serik d'Deneith]] keep their full statblocks for later sessions. Use the lighter numbers below for this fight only.
 
 ## If the Players Fight [[The Raiders]]
 | Round | Who | Notes |
@@ -23,7 +23,7 @@ Runs [[Scene 5 - Train Combat]] for **three level 3 characters**. [[Captain Ash]
 | Round | Who | Notes |
 |-------|-----|-------|
 | 1 | 1 Deneith Guard | The others are busy with the raiders |
-| 3 | [[Marshal Serik ir'Deneith]] | Comes back from the security car |
+| 3 | [[Marshal Serik d'Deneith]] | Comes back from the security car |
 
 **Serik for this fight:** 52 HP, no Battle Master maneuvers. He falls back to the cargo car at 17 HP.
 

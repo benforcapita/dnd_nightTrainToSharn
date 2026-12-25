@@ -37,5 +37,5 @@ They were right.
 ## DM Notes
 - Let players study the statue. Let them feel its age.
 - [[Professor Nymm]] knows some of this. He is afraid to say it aloud.
-- The runes are in Old Dhakaani — DC 20 History or DC 18 with [[Professor Nymm|Nymm]|Nymm]]'s help
+- The runes are in Old Dhakaani — DC 20 History or DC 18 with [[Professor Nymm|Nymm]]'s help
 - If the shard is removed, the statue becomes inert... but not dead. It is watching.

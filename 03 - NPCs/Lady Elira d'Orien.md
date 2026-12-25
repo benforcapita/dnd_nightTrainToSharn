@@ -5,7 +5,7 @@ tags:
   - dragonmarked
   - house-orien
 ---
-# Lady Elira ir'Orien
+# Lady Elira d'Orien
 
 ## Overview
 A rising star in [[House Orien]] — young, beautiful, politically savvy, and absolutely ruthless beneath a mask of progressive idealism.
@@ -13,7 +13,7 @@ Elira organized [[The Firefly]] maiden voyage and the "veterans' honor program" 
 She does not know about [[The Siberys Shard]]. That was above her clearance.
 
 > **Hebrew / עברית:**
-> **ליידי אלירה איר'אוריין** — כוכבת עולה בבית אוריין — צעירה, יפה, חכמת פוליטיקה, ואכזרית לחלוטין מתחת למסכת אידיאליזם פרוגרסיבי.
+> **ליידי אלירה ד'אוריין** — כוכבת עולה בבית אוריין — צעירה, יפה, חכמת פוליטיקה, ואכזרית לחלוטין מתחת למסכת אידיאליזם פרוגרסיבי.
 
 ## Appearance
 - Early 30s, chestnut hair in elaborate Galifar-era braids
@@ -42,7 +42,7 @@ She does not know about [[The Siberys Shard]]. That was above her clearance.
 ## Statblock
 
 ```statblock
-name: Lady Elira ir'Orien
+name: Lady Elira d'Orien
 size: Medium
 type: humanoid
 subtype: human noble

@@ -20,7 +20,7 @@ This is the complete campaign structure, merging the original Night Train to Sha
 The party settles into Sharn and receives **The Dragon's Rest** — a bridge pub spanning two towers, gifted as compensation (or guilt money) after the Firefly incident.
 
 ### Key Events
-- Getting the deed from Lady Elira ir'Orien or as a settlement from House Orien's legal fixers
+- Getting the deed from Lady Elira d'Orien or as a settlement from House Orien's legal fixers
 - Discovering the pub is a fixer-upper with its own history (and possibly a ghost, a hidden room, or a rival)
 - Meeting the neighbors: a shifter community, a Boromar-operated gambling den, a House Ghallanda rival pub
 - **Emmek d'Ghallanda** — a rival restaurateur who wants the Dragon's Rest shut down
@@ -61,8 +61,8 @@ Each faction has a patron who approaches the party:
 | **Daask** | Niho Koi | Monster muscle, Droaam contacts, no questions asked |
 | **House Tarkanan** | Oleander Nightbloom | Aberrant dragonmark secrets, revenge against the Houses |
 | **The Tyrants** | Leara (shifter face) | Information, identities, escape routes — "We are everyone." |
-| **House Orien** | Lady Elira ir'Orien | Legitimacy, resources, political cover — "Return what's ours." |
-| **House Deneith** | Marshal Serik ir'Deneith | Protection, muscle, legal immunity — "Sign here." |
+| **House Orien** | Lady Elira d'Orien | Legitimacy, resources, political cover — "Return what's ours." |
+| **House Deneith** | Marshal Serik d'Deneith | Protection, muscle, legal immunity — "Sign here." |
 | **The Twelve** | "Cipher" (anonymous) | Arcane knowledge, research access — "We already know more than you." |
 | **The Aurum** | Lord Vex ir'Tharn | Wealth, connections, artifact trade — "Name your price." |
 | **The Raiders** | Captain Ash (if alive) | Truth about the Houses, a cause worth fighting for |

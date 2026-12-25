@@ -5,7 +5,7 @@ tags:
   - dragonmarked
   - house-deneith
 ---
-# Marshal Serik ir'Deneith
+# Marshal Serik d'Deneith
 
 ## Overview
 A veteran soldier of the [[Timeline|Last War]] who sold his sword to [[House Deneith]] after the Treaty.
@@ -13,7 +13,7 @@ Serik is not cruel, but he is cold. He believes in order, contracts, and the cha
 He has killed more people than he can remember. He does not sleep well.
 
 > **Hebrew / עברית:**
-> **מרשל סריק איר'דינית** — חייל משוחרר מהמלחמה האחרונה שמכר את חרבו לבית דינית לאחר ההסכם. סריק לא אכזרי, אך הוא קר. הוא מאמין בסדר, בחוזים, ובשרשרת הפיקוד.
+> **מרשל סריק ד'דינית** — חייל משוחרר מהמלחמה האחרונה שמכר את חרבו לבית דינית לאחר ההסכם. סריק לא אכזרי, אך הוא קר. הוא מאמין בסדר, בחוזים, ובשרשרת הפיקוד.
 
 ## Appearance
 - Late 40s, shaved head scarred from a Thrane flamethrower
@@ -29,7 +29,7 @@ He has killed more people than he can remember. He does not sleep well.
 - Has a dry, unexpected sense of humor that only surfaces after he trusts someone
 
 ## Relationships
-- **Lady [[Lady Elira ir'Orien|Elira] ir'Orien|Elira]]:** "The client. Nothing more."
+- **Lady [[Lady Elira d'Orien|Elira]]:** "The client. Nothing more."
 - **[[Captain Ash]]:** He knows [[Captain Ash|Ash]] from the war — different units, same battlefields. He will not admit this.
 - **The Players:** Potential assets or liabilities. Nothing more. Nothing less.
 
@@ -42,7 +42,7 @@ He has killed more people than he can remember. He does not sleep well.
 ## Statblock
 
 ```statblock
-name: Marshal Serik ir'Deneith
+name: Marshal Serik d'Deneith
 size: Medium
 type: humanoid
 subtype: human veteran

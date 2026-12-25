@@ -11,12 +11,12 @@ tags:
 ## Overview
 Leader of the raider attack on [[The Firefly]]. Former veteran of the [[Timeline|Last War]].
 Professional, intelligent, and deeply distrustful of the dragonmarked houses.
-Ash is not cruel for the sake of cruelty. He believes the Houses are becoming too powerful, that dangerous artifacts are being hidden, and that another war is inevitable.
-His motivation: steal the hidden [[The Siberys shard|Siberys shard] before it disappears into House-controlled territory.
-**Important:** Ash does NOT know exactly what the shard does. Only that multiple powerful factions are searching for it.
+Ash is not cruel for the sake of cruelty. He believes the Houses are becoming too powerful, and that another war is inevitable.
+His motivation: take a crate that matters to the Houses, on the night they are showing off to the whole continent.
+**Important:** Ash does NOT know what is in the crate. He knows nothing about [[The Statue]] or [[The Siberys Shard]]. He is the first antagonist the party meets, not the man with the answers.
 
 > **Hebrew / עברית:**
-> **קפטן אש** — מנהל ההתקפה של השודדים על גחלילית. חייל משוחרר לשעבר מהמלחמה האחרונה. מקצועי, חכם, וחשוד עמוקות כלפי בתי הדרקון. אש לא אכזרי לשם אכזריות. הוא מאמין שהבתים הופכים חזקים מדי, שארטיפקטים מסוכנים מוטמנים, ושמלחמה נוספת בלתי נמנעת.
+> **קפטן אש** — מנהל ההתקפה של השודדים על גחלילית. חייל משוחרר לשעבר מהמלחמה האחרונה. מקצועי, חכם, וחשוד עמוקות כלפי בתי הדרקון. אש לא אכזרי לשם אכזריות. הוא מאמין שהבתים הופכים חזקים מדי ושמלחמה נוספת בלתי נמנעת. הוא לא יודע מה יש בארגז.
 
 ## Appearance
 - Late 30s, weathered face with a scar across the left eyebrow
@@ -33,7 +33,7 @@ His motivation: steal the hidden [[The Siberys shard|Siberys shard] before it di
 
 ## Relationships
 - **His Crew:** Family. He has buried six of them. He will not bury more.
-- **[[House Deneith]] / [[Marshal Serik ir'Deneith|Serik]]:** Bitter enemies on paper. But they fought on opposite sides of the same battle once. Neither has forgotten.
+- **[[House Deneith]] / [[Marshal Serik d'Deneith|Serik]]:** Bitter enemies on paper. But they fought on opposite sides of the same battle once. Neither has forgotten.
 - **The Players:** He sees himself in them — broken, used, discarded. He wants them to wake up.
 - **Whoever Tipped Him:** He doesn't know their identity. He received coded messages through a dead drop in [[Sharn|The Cogs]].
 

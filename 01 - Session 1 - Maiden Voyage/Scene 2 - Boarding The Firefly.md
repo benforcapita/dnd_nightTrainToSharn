@@ -37,7 +37,7 @@ But beneath it all: a faint vibration, like the train is *hungry*.
 > אך כשהם חושבים שאף אחד לא רואה, החיוכים שלהם נסדקים. עיניהם מוצאות את קרון המטען. והם נראים מפחדים."*
 
 ## Key Locations Shown
-- **First Class Lounge** — where Lady [[Lady Elira ir'Orien|Elira] ir'Orien|Elira]] holds court
+- **First Class Lounge** — where Lady [[Lady Elira d'Orien|Elira]] holds court
 - **Dining Car** — silver service, crystal, uncomfortable stares
 - **First Class Cabins** — the veterans' ticket is first class, so the players get private cabins in the car set aside for dignitaries who canceled
 - **Passenger Cars** — ordinary seats, full of people who notice where the veterans are being led
@@ -45,8 +45,8 @@ But beneath it all: a faint vibration, like the train is *hungry*.
 - **Cargo Car** — locked, guarded, *interesting*
 
 ## NPCs Introduced
-- **[[Lady Elira ir'Orien|Elira] ir'Orien|Elira]] ir'Orien]]** — welcoming speech, practiced warmth
-- **[[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]] ir'Deneith]]** — security briefing, cold efficiency
+- **[[Lady Elira d'Orien]]** — welcoming speech, practiced warmth
+- **[[Marshal Serik d'Deneith]]** — security briefing, cold efficiency
 - **[[Professor Nymm]]** — eccentric scholar, obsessed with the cargo
 - Various servants, guards, and aristocratic passengers
 
@@ -59,7 +59,7 @@ But beneath it all: a faint vibration, like the train is *hungry*.
 - A passenger complains about the cold in car 4 — the cargo car
 
 ## Transition to Scene 3
-The train shudders once — a deep, resonant lurch — and then glides forward. [[Thronehold Station]] falls away. [[The Firefly]] is underway.
+The train shudders once — a deep, resonant lurch — and then glides forward. [[Scene 1 - Thronehold Station|Thronehold Station]] falls away, and for one long minute there is only the new bridge and the black water under it. No train has ever crossed here before. [[The Firefly]] is underway.
 
 > **Hebrew / עברית:**
-> *הרכבת רועדת פעם — תזוזה עמוקה ומהדהדת — ואז נעה קדימה חלקית. תחנת ת'רונהולד נעלמת. גחלילית בדרכה.*
+> *הרכבת רועדת פעם — תזוזה עמוקה ומהדהדת — ואז נעה קדימה חלקית. תחנת ת'רונהולד נעלמת, ולדקה ארוכה יש רק את הגשר החדש ואת המים השחורים מתחתיו. אף רכבת לא עברה כאן קודם. גחלילית בדרכה.*

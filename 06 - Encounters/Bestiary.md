@@ -25,9 +25,9 @@ This file indexes all statblocks for the **Night Train to [[Sharn]]** campaign.
 | Creature | CR | Source | Role |
 |----------|-----|--------|------|
 | [[Captain Ash]] | 5 | Ash | Villain / Ally |
-| [[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]] ir'Deneith]] | 5 | Serik | House Deneith |
+| [[Marshal Serik d'Deneith]] | 5 | Serik | House Deneith |
 | [[Professor Nymm]] | 3 | Nymm | Morgrave Scholar |
-| [[Lady Elira ir'Orien|Elira] ir'Orien|Elira]] ir'Orien]] | 1/4 | Elira | House Orien |
+| [[Lady Elira d'Orien]] | 1/4 | Elira | House Orien |
 
 ---
 
@@ -44,9 +44,9 @@ This file indexes all statblocks for the **Night Train to [[Sharn]]** campaign.
 **Deneith Forces:**
 - 2x Deneith Guard
 - 1x Deneith Elite Guard
-- [[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]] ir'Deneith]] (defends cargo car)
+- [[Marshal Serik d'Deneith]] (defends cargo car)
 
 **Civilians:**
 - [[Professor Nymm]] (hiding)
-- Lady [[Lady Elira ir'Orien|Elira] ir'Orien|Elira]] (in cabin with wards)
+- Lady [[Lady Elira d'Orien|Elira]] (in cabin with wards)
 - Passengers (cowering)

@@ -8,9 +8,9 @@ tags:
 # Who Told [[Captain Ash]]?
 
 ## The Mystery
-[[Captain Ash|Ash]] knew [[The Firefly]] was carrying something important.
+[[Captain Ash|Ash]] knew which crate on [[The Firefly]] to take.
 He knew which car. He knew the approximate timing.
-He did not know about [[The Siberys Shard]] specifically — only that [[House Orien]] was moving "something dangerous."
+He did not know what was in it. He had never heard of [[The Statue]] or [[The Siberys Shard]].
 
 Someone inside — or connected to — [[House Orien]] leaked this information.
 Who? And why?
@@ -19,11 +19,11 @@ Who? And why?
 
 ### 1. [[The Aurum]] (Most Likely)
 - They want chaos. Chaos creates opportunity.
-- They tipped off [[Captain Ash|Ash]] hoping he would steal [[The Statue]], then they would steal it from him.
+- They pointed [[Captain Ash|Ash]] at the crate without telling him what it held, hoping he would steal it, then they would steal it from him.
 - They did not expect the players to end up with it.
 
 ### 2. A Rival Within [[House Orien]]
-- Someone who wants [[Lady Elira ir'Orien|Elira] ir'Orien|Elira]] to fail.
+- Someone who wants [[Lady Elira d'Orien|Elira]] to fail.
 - [[The Firefly]] is her test. If it goes wrong, she is disgraced.
 - This person may be working with [[The Twelve]] or acting alone.
 

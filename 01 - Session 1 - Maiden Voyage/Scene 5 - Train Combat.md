@@ -28,10 +28,10 @@ The fight sprawls across multiple cars. Use the [[Environmental Hazards]] table 
 - **2 Train Raiders** — holding the engine car; they return with the Heavy in [[Scene 6 - The Statue Car]]
 - **[[Captain Ash]]** — commanding from the junction between cars
 
-### [[House Deneith]] Security (3 guards + [[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]])
+### [[House Deneith]] Security (3 guards + [[Marshal Serik d'Deneith|Serik]])
 - **2 Deneith Guards** — standard soldiers, outmatched but disciplined
-- **1 Elite Guard** — protecting Lady [[Lady Elira ir'Orien|Elira] ir'Orien|Elira]]'s cabin
-- **[[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]] ir'Deneith]]** — defending the cargo car with lethal intent
+- **1 Elite Guard** — protecting Lady [[Lady Elira d'Orien|Elira]]'s cabin
+- **[[Marshal Serik d'Deneith]]** — defending the cargo car with lethal intent
 
 ### Neutral/Civilians
 - **[[Professor Nymm]]** — hiding under a table, taking frantic notes
@@ -44,10 +44,10 @@ The fight sprawls across multiple cars. Use the [[Environmental Hazards]] table 
 | Approach | Risk | Reward |
 |----------|------|--------|
 | Help [[Captain Ash|Ash]] open the seal | Betray [[House Orien]]; gain [[Captain Ash|Ash]]'s respect | Learn what's in the crate |
-| Help [[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]] repel [[The Raiders]] | Gain House favor; become pawns | Safety, but no answers |
+| Help [[Marshal Serik d'Deneith|Serik]] repel [[The Raiders]] | Gain House favor; become pawns | Safety, but no answers |
 | Play both sides | Dangerous; could anger everyone | Maximum information |
 | Protect civilians | Morally right; no material gain | XP; possible allies later |
-| Investigate [[Lady Elira ir'Orien|Elira] ir'Orien|Elira]]'s cabin | Off the main fight; reveals secrets | Plot advancement |
+| Investigate [[Lady Elira d'Orien|Elira]]'s cabin | Off the main fight; reveals secrets | Plot advancement |
 
 ## Key Moments
 
@@ -62,14 +62,14 @@ A raider on the roof is struck by debris and crashes through the dining car ceil
 - **New hazard:** Open Roof Gust (see [[Environmental Hazards]])
 - Anyone within 10 feet of the hole risks being pulled out
 
-### Round 5-6: [[Captain Ash|Ash]] vs. [[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]]
+### Round 5-6: [[Captain Ash|Ash]] vs. [[Marshal Serik d'Deneith|Serik]]
 If both are still standing, they clash at the cargo car junction.
-**[[Captain Ash|Ash]]:** *"You sold your sword to the highest bidder, [[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]]. At least I still believe in something."*
-**[[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]]:** *"I believe in contracts. And my contract says you die on this train."*
+**[[Captain Ash|Ash]]:** *"You sold your sword to the highest bidder, [[Marshal Serik d'Deneith|Serik]]. At least I still believe in something."*
+**[[Marshal Serik d'Deneith|Serik]]:** *"I believe in contracts. And my contract says you die on this train."*
 
 **Hebrew:**
 **[[Captain Ash|Ash]]:** *"מכרת את חרבך למציע הגבוה ביותר, סריק. לפחות אני עדיין מאמין במשהו."*
-**[[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]]:** *"אני מאמין בחוזים. והחוזה שלי אומר שתמות על הרכבת הזו."*
+**[[Marshal Serik d'Deneith|Serik]]:** *"אני מאמין בחוזים. והחוזה שלי אומר שתמות על הרכבת הזו."*
 
 ## Environmental Hazard: Sudden Turn
 At initiative count 20, the train takes a sharp curve:
@@ -79,5 +79,5 @@ At initiative count 20, the train takes a sharp curve:
 
 ## Resolution Paths
 - **If [[Captain Ash|Ash]] wins:** He opens the crate, sees [[The Statue]], is interrupted by players or surviving Deneith forces before he can extract it.
-- **If [[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]] wins:** He drives off [[The Raiders]] but the seal is already damaged — [[The Statue]]'s hidden compartment cracks open, revealing a faint golden glow.
+- **If [[Marshal Serik d'Deneith|Serik]] wins:** He drives off [[The Raiders]] but the seal is already damaged — [[The Statue]]'s hidden compartment cracks open, revealing a faint golden glow.
 - **If players mediate:** A tense standoff. Both sides want [[The Statue]]. Both sides distrust each other. The players become the deciding factor.

@@ -16,14 +16,15 @@ tags:
 > **Hebrew / עברית:**
 > שנה 998 YK — ההווה. שנתיים לאחר הסכם ת'רונהולד. המלחמה האחרונה הסתיימה רשמית. סייר עדיין שממה — המourning רודף כל שיחה. חמש האומות קיימות בשלום שביר ותיאטרלי. בית אוריין משיקה את גחלילית כסמל לאחדות.
 
-## 996 YK — The Mourning
+## 994 YK — The Mourning
 - Cyre is destroyed in a single day
 - Millions dead
 - No one knows why
-- The war ends because everyone is terrified of what comes next
+- The rail lines through Cyre are gone, and the continent is left with two separate networks
+- The war winds down because everyone is terrified of what comes next, and ends with the Treaty of [[Thronehold]] in 996 YK
 
 > **Hebrew / עברית:**
-> שנה 996 YK — הMourning. סייר הושמדה ביום אחד. מיליונים מתו. איש לא יודע למה. המלחמה הסתיימה כי כולם מפחדים ממה שיבוא.
+> שנת 994 YK — יום האבל (Mourning). סייר הושמדה ביום אחד. מיליונים מתו. איש לא יודע למה. כולם מפחדים ממה שיבוא, והמלחמה מסתיימת בהסכם ת'רונהולד בשנת 996.
 
 ## 894-996 YK — The Last War
 - A century of continental conflict

@@ -56,8 +56,8 @@ Inside the crack — visible now as the arcane seal fails — rests a fragment o
 - Hums at a frequency felt in the sternum, not heard
 - When exposed, the air tastes of ozone and copper
 
-**If identified (Arcana DC 15 or [[Professor Nymm|Nymm]|Nymm]]'s help):**
-This is a **[[The Siberys shard|Siberys shard]** — a fragment of the dragon above. They are incredibly rare, incredibly valuable, and incredibly dangerous. The dragonmarked houses would kill for one. The dragons of Argonnessen would start wars for one.
+**If identified (Arcana DC 15 or [[Professor Nymm|Nymm]]'s help):**
+This is a **[[The Siberys Shard|Siberys shard]]** — a fragment of the dragon above. They are incredibly rare, incredibly valuable, and incredibly dangerous. The dragonmarked houses would kill for one. The dragons of Argonnessen would start wars for one.
 
 > **Hebrew / עברית:**
 > **השבר:** בתוך הסדק — נראה כעת כשהחותם הארקאני נכשל — נח שבר של **דרקון סיביריס**.
@@ -69,10 +69,10 @@ Everyone in the cargo car wants the shard. Here's what each party wants:
 
 | Party | Goal | What They Offer |
 |-------|------|---------------|
-| **[[Captain Ash]]** | Take the shard away from House control | Truth, protection, a cause |
-| **Marshal [[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]]** | Secure it for [[House Orien]] / Deneith | Safety, gold, House patronage |
+| **[[Captain Ash]]** | Leave with whatever the Houses wanted hidden, once he sees it | Protection, a cause |
+| **Marshal [[Marshal Serik d'Deneith|Serik]]** | Secure it for [[House Orien]] / Deneith | Safety, gold, House patronage |
 | **[[Professor Nymm]]** | Study it for "the greater good" | Knowledge, academic credibility |
-| **Lady [[Lady Elira ir'Orien|Elira] ir'Orien|Elira]]** (if present) | Ensure it reaches [[Sharn]] as planned | Political power, advancement |
+| **Lady [[Lady Elira d'Orien|Elira]]** (if present) | Ensure it reaches [[Sharn]] as planned | Political power, advancement |
 
 **[[The Raiders]] are not done.** As the party debates, reinforcements arrive — a second wave, or the first wave regroups. The train is still under attack.
 

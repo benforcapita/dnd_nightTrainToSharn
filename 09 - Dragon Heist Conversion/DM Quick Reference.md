@@ -30,7 +30,7 @@ tags:
 | **Daask** | Niho Koi | Arm Droaam for conquest | Niho Koi — threatening, powerful, offers monster muscle |
 | **House Tarkanan** | Oleander Nightbloom | Destroy the dragonmarked houses | Oleander — cultured, sincere, offers revenge |
 | **The Tyrants** | Faceless Council | Auction to everyone, profit from chaos | Leara — friendly shifter, offers information, wants information |
-| **House Orien** | Lady Elira ir'Orien | Recover the shard quietly | Formal letter, offers legitimacy and resources |
+| **House Orien** | Lady Elira d'Orien | Recover the shard quietly | Formal letter, offers legitimacy and resources |
 | **House Deneith** | Marshal Serik | Fulfill contracts, maintain order | Protection contract — surveillance disguised as security |
 | **The Twelve** | Cipher | Study and weaponize the shard | Anonymous communication, offers arcane knowledge |
 | **The Aurum** | Lord Vex ir'Tharn | Acquire for leverage and profit | Gold-leaf letter, offers to buy the shard outright |
@@ -106,8 +106,8 @@ Full quest catalog: [[Sharn Side Quests]]
 
 | NPC | Faction | Role |
 |---|---|---|
-| Lady Elira ir'Orien | House Orien | Gratitude/guilt, wants shard back |
-| Marshal Serik ir'Deneith | House Deneith | Honorable hunter, possible ally |
+| Lady Elira d'Orien | House Orien | Gratitude/guilt, wants shard back |
+| Marshal Serik d'Deneith | House Deneith | Honorable hunter, possible ally |
 | Professor Nymm | The Twelve (?), Aurum (?), Independent (?) | Vanished researcher, knows too much |
 | Captain Ash | The Raiders | Sympathetic antagonist, potential ally |
 | Corrin Delmaco | Boromar Clan | Friendly patron, professional criminal |

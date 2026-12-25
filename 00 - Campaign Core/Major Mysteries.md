@@ -63,8 +63,8 @@ tags:
 ## 3. Who Tipped Off Captain Ash?
 
 **What the party knows:**
-- Captain Ash had intelligence about The Firefly's secret cargo
-- Someone told him about the statue and the shard
+- Captain Ash knew which crate to take, and when
+- Someone pointed him at it, and never told him what was inside
 - That someone is still out there
 
 **What is true (choose based on main villain):**
@@ -155,7 +155,7 @@ tags:
 
 **What is true (choose one):**
 - **Cipher is Professor Nymm.** The absent-minded professor is The Twelve's most dangerous operative. His "research" on the train was surveillance. His "disappearance" was extraction.
-- **Cipher is Lady Elira ir'Orien.** The idealistic heir is playing a very long game. She arranged the Firefly incident to expose corruption within House Orien — and advance her own position.
+- **Cipher is Lady Elira d'Orien.** The idealistic heir is playing a very long game. She arranged the Firefly incident to expose corruption within House Orien — and advance her own position.
 - **Cipher is multiple people.** The Twelve uses "Cipher" as a title, not a name. Every Cipher the party meets is a different person — and none of them know who the others are.
 - **Cipher is a warforged.** A construct designed by The Twelve for surveillance and manipulation. It has no identity because it was never given one.
 - **Cipher is the shard itself.** The Forge-Warden's consciousness, speaking through the crystal, manipulating events to bring the Key and the shard together.

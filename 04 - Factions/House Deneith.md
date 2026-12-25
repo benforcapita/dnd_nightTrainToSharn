@@ -8,7 +8,7 @@ tags:
 # House Deneith
 
 ## Overview
-The House of the Sentinel. Mark of the Beast ( griffon / גריפון ). Mercenaries, bodyguards, and security contractors.
+The House of the Sentinel. Mark of Sentinel. Mercenaries, bodyguards, and security contractors.
 The blades you hire when you want clean hands and dirty work.
 
 ## Philosophy
@@ -18,13 +18,13 @@ But since the Treaty, some Deneith veterans are starting to ask why anyway.
 
 ## Role in the Campaign
 - Providing security for [[The Firefly]]
-- [[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]] and his guards are embedded operatives
+- [[Marshal Serik d'Deneith|Serik]] and his guards are embedded operatives
 - Will hunt the players if [[House Orien]] orders it
 - May offer "protection" that is actually surveillance
 
 ## Key Members
-- **[[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]] ir'Deneith]]** — honorable man in a dishonorable job
-- **Commander Aldra d'Deneith** — [[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]]'s superior; cold, efficient, dangerous
+- **[[Marshal Serik d'Deneith]]** — honorable man in a dishonorable job
+- **Commander Aldra d'Deneith** — [[Marshal Serik d'Deneith|Serik]]'s superior; cold, efficient, dangerous
 - **The Bladebreakers** — an elite unit for "sensitive" operations
 
 ## Hebrew Name Note

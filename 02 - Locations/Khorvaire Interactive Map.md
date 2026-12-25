@@ -34,7 +34,7 @@ marker: default, 36, 82, Terminus Station, Terminus Station
 
 ## [[The Firefly]]'s Journey
 
-The **[[The Firefly|Firefly]]** travels the primary lightning rail artery connecting **[[Thronehold]]** to **[[Sharn]]** — the two most important cities in post-war Khorvaire.
+The **[[The Firefly|Firefly]]** opens the first lightning rail line connecting **[[Thronehold]]** to **[[Sharn]]** — the two most important cities in post-war Khorvaire.
 
 ### Route Overview
 - **Origin:** [[Thronehold|Thronehold Station]] — the fractured capital, city of ghosts and crowns
@@ -45,7 +45,7 @@ The **[[The Firefly|Firefly]]** travels the primary lightning rail artery connec
 ### Key Locations
 
 #### [[Thronehold]]
-The departure point. A city occupied by soldiers from all Five Nations who patrol the same streets but refuse to acknowledge each other. The Treaty of [[Thronehold]] was signed here. So was the [[Timeline|Mourning]] born.
+The departure point. An island city split into four quarters, one for each surviving nation. The Firefly's voyage opens the first rail line ever to reach it, over a new bridge. The Treaty of [[Thronehold]] was signed here. So was the [[Timeline|Mourning]] born.
 
 #### Starilaskur
 A Brelish trade hub on the shore of Lake Brey. [[House Orien]] maintains a major conductor stone array here.
@@ -54,7 +54,7 @@ A Brelish trade hub on the shore of Lake Brey. [[House Orien]] maintains a major
 Border town between Breland and Thrane. Tensions remain high despite the Treaty.
 
 #### Aruldusk
-Aundairan city known for its arcane universities and crystal production.
+City in Thrane, near Lake Arul, known for its arcane universities and crystal production.
 
 #### Passage
 The last major stop before [[Sharn]]. A city built around the lightning rail itself — transfer point for routes to the Eldeen Reaches and beyond.

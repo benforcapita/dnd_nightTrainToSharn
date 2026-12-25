@@ -37,16 +37,18 @@ The players are in the dining car when the first explosion rocks the train — n
 Through the smoke and rain entering through broken windows, **[[Captain Ash]]** steps into the dining car. His arcane goggles reflect the emergency lights. His voice is calm — almost gentle.
 
 **Read Aloud:**
-> *"Nobody needs to die today. We're here for what's in the cargo car. [[House Orien]] has been moving ancient weapons across [[Khorvaire Interactive Map|Khorvaire]] under the guise of unity. We're here to stop that. Stay down. Stay quiet. And when this is over, tell your children you saw something worth remembering."*
+> *"Nobody needs to die today. We came for one crate. Stay down, stay quiet, and tomorrow you'll have a story to tell."*
 
 **Hebrew:**
-> *"אף אחד לא צריך למות היום. אנחנו כאן בשביל מה שבקרון המטען. בית אוריין העבירו נשקים עתיקים ברחבי חורוויר תחת מסווה של אחדות. אנחנו כאן כדי לעצור את זה. הישארו למטה. הישארו בשקט. וכשזה ייגמר, ספרו לילדים שלכם שראיתם משהו ששווה לזכור."*
+> *"אף אחד לא צריך למות היום. באנו בשביל ארגז אחד. תישארו למטה, תישארו בשקט, ומחר יהיה לכם סיפור לספר."*
+
+The full description of his entrance, matched to his track, is in [[Session 1 - Read-Aloud]].
 
 ## First-Class Tickets
 The raiders controlling the passengers sort them by ticket. First class means House friends, so the players are treated as such until [[Captain Ash|Ash]] looks at them properly and sees soldiers.
 
 ## What [[Captain Ash|Ash]] Actually Wants
-He wants [[The Statue]]. He believes it contains something dangerous that [[House Orien]] plans to weaponize. He is half-right. He does not know about [[The Siberys Shard]] — only that [[The Statue]] is important.
+One crate. Someone told him which car it is in and when the train would pass. He took the job because it hurts the Houses on their big night. He does not know what is inside, and he knows nothing about [[The Statue]] or [[The Siberys Shard]].
 
 ## Player Choices
 - **Fight:** [[The Raiders]] are CR-appropriate but well-coordinated. [[Captain Ash|Ash]] will try to avoid killing.
@@ -55,8 +57,8 @@ He wants [[The Statue]]. He believes it contains something dangerous that [[Hous
 - **Flee:** Moving between cars is dangerous but possible.
 
 ## Complications
-- **Lady [[Lady Elira ir'Orien|Elira] ir'Orien|Elira]]** is not in the dining car — she retreated to her private cabin when the lights flickered. Suspicious timing.
-- **Marshal [[Marshal Serik ir'Deneith|Serik] ir'Deneith|Serik]]** and his guards engage [[The Raiders]] in the security car. Gunfire echoes.
+- **Lady [[Lady Elira d'Orien|Elira]]** is not in the dining car — she retreated to her private cabin when the lights flickered. Suspicious timing.
+- **Marshal [[Marshal Serik d'Deneith|Serik]]** and his guards engage [[The Raiders]] in the security car. Gunfire echoes.
 - **[[Professor Nymm]]** is trying to get *to* the cargo car, not away from it. "I need to see it!"
 
 ## Transition to Scene 5

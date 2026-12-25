@@ -9,7 +9,7 @@ tags:
 ## What Happened (Official Version)
 "On the evening of [date], terrorist sympathizers attempted to sabotage the maiden voyage of [[The Firefly]] lightning rail.
 [[House Deneith]] security forces successfully repelled the attack.
-[[Lady Elira ir'Orien|Elira] ir'Orien|Elira]] ir'Orien]] demonstrated exceptional leadership under fire.
+[[Lady Elira d'Orien]] demonstrated exceptional leadership under fire.
 No casualties among civilian VIPs. Minimal property damage.
 [[The Firefly]] arrived at [[Terminus Station]], [[Sharn]], only slightly behind schedule."
 

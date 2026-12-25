@@ -16,7 +16,7 @@ This document maps **Waterdeep: Dragon Heist** (via the Eberron conversion guide
 |---|---|
 | **Forgotten Relics** (E:RftLW intro) | **Session 1: The Firefly** — the train heist introduces the party, the shard, the mystery, and the tone |
 | **Trollskull Manor / Bazaar Belltower** | **The Dragon's Rest** — a bridge pub spanning two towers, gifted to the party as compensation/hush money after The Firefly |
-| **Volo** | **Professor Nymm** (owes the party — or wants to study the shard) or **Lady Elira ir'Orien** (gratitude/guilt) |
+| **Volo** | **Professor Nymm** (owes the party — or wants to study the shard) or **Lady Elira d'Orien** (gratitude/guilt) |
 | **The Stone of Golorr** | **The Siberys Shard** — the shard is the key. When attuned, it reveals the location of **Duur'Sharaat**, the lost Dhakaani workshop beneath Sharn |
 | **The Vault of Dragons (500k gp)** | **Duur'Sharaat** — a legendary Dhakaani creation forge and schema archive sealed beneath Old Sharn. Inside: the lost **Storm Spire Schema**, worth half a million galifars to Merrix d'Cannith — and worth a kingdom to everyone else |
 | **4 Villains** (Xanathar, Cassalanters, Jarlaxle, Manshoon) | **4 Sharn Syndicates** — Boromar Clan, Daask, House Tarkanan, The Tyrants — each with their own plan for the schema |

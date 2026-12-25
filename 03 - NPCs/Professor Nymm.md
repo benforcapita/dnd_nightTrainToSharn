@@ -26,11 +26,11 @@ Nymm is on [[The Firefly]] because he brokered access to [[The Statue]]. He beli
 - Terrified of violence but fascinated by its history
 
 ## Relationships
-- **Lady [[Lady Elira ir'Orien|Elira] ir'Orien|Elira]]:** Suspicious of her motives but needs her access
+- **Lady [[Lady Elira d'Orien|Elira]]:** Suspicious of her motives but needs her access
 - **Professor Nymm's "Collector":** Someone he calls "the Reader" has been feeding him information about [[House Orien]]'s artifact transports.
 
 ## Secrets
-- Nymm has already seen a [[The Siberys shard|Siberys shard] once — during an expedition to Xen'drik. He never told anyone what it showed him.
+- Nymm has already seen a [[The Siberys Shard|Siberys shard]] once — during an expedition to Xen'drik. He never told anyone what it showed him.
 - He knows [[The Statue]] contains something but does not know it's a shard. He thinks it's a "prophecy codex."
 - He is being slowly poisoned by someone at [[Sharn|Morgrave]] — low doses of dreamlily extract in his tea. It is making him more paranoid.
 - He has a sending stone connected to [[The Aurum]] but has never used it. He is afraid of what they want.
